@@ -1,0 +1,251 @@
+restaurant_key,restaurant_nk,restaurant_name,restaurant_category,restaurant_address,city,country_code,country_name,is_active
+1,"restaurant 11699|castillo drive|albany|ar","Restaurant 11699",B,"Castillo Drive",Albany,AR,Argentina,1
+2,"restaurant 1556|burnett road|albany|ar","Restaurant 1556",B,"Burnett Road",Albany,AR,Argentina,1
+3,"restaurant 17263|santa monica road|annapolis|ar","Restaurant 17263",B,"Santa Monica Road",Annapolis,AR,Argentina,1
+4,"restaurant 1893|north ventu park road|annapolis|ar","Restaurant 1893",C,"North Ventu Park Road",Annapolis,AR,Argentina,1
+5,"restaurant 18944|n harrison st|annapolis|ar","Restaurant 18944",D,"N Harrison St",Annapolis,AR,Argentina,1
+6,"restaurant 26880|richmond hill|annapolis|ar","Restaurant 26880",A,"Richmond Hill",Annapolis,AR,Argentina,1
+7,"restaurant 21751|north preisker lane|atlanta|ar","Restaurant 21751",A,"North Preisker Lane",Atlanta,AR,Argentina,1
+8,"restaurant 453|carpinteria north|atlanta|ar","Restaurant 453",B,"Carpinteria North",Atlanta,AR,Argentina,1
+9,"restaurant 494|redwood highway|atlanta|ar","Restaurant 494",A,"Redwood Highway",Atlanta,AR,Argentina,1
+10,"restaurant 16501|camelback rd|augusta|ar","Restaurant 16501",C,"Camelback Rd",Augusta,AR,Argentina,1
+11,"restaurant 18165|san luis obispo north|austin|ar","Restaurant 18165",B,"San Luis Obispo North",Austin,AR,Argentina,1
+12,"restaurant 1216|katella avenue|baton rouge|ar","Restaurant 1216",D,"Katella Avenue","Baton Rouge",AR,Argentina,1
+13,"restaurant 25063|jones road|baton rouge|ar","Restaurant 25063",C,"Jones Road","Baton Rouge",AR,Argentina,1
+14,"restaurant 264|greenwood road|baton rouge|ar","Restaurant 264",B,"Greenwood Road","Baton Rouge",AR,Argentina,1
+15,"restaurant 17155|south roosevelt drive|bismarck|ar","Restaurant 17155",C,"South Roosevelt Drive",Bismarck,AR,Argentina,1
+16,"restaurant 3079|east fry blvd.|bismarck|ar","Restaurant 3079",D,"East Fry Blvd.",Bismarck,AR,Argentina,1
+17,"restaurant 6195|bayshore freeway|bismarck|ar","Restaurant 6195",A,"Bayshore Freeway",Bismarck,AR,Argentina,1
+18,"restaurant 6805|santa rosa north|bismarck|ar","Restaurant 6805",D,"Santa Rosa North",Bismarck,AR,Argentina,1
+19,"restaurant 2945|hutchinson rd|boston|ar","Restaurant 2945",D,"Hutchinson Rd",Boston,AR,Argentina,1
+20,"restaurant 535|carpinteria avenue|boston|ar","Restaurant 535",C,"Carpinteria Avenue",Boston,AR,Argentina,1
+21,"restaurant 629|n kentwood|boston|ar","Restaurant 629",A,"N Kentwood",Boston,AR,Argentina,1
+22,"restaurant 16184|carpinteria south|carson city|ar","Restaurant 16184",A,"Carpinteria South","Carson City",AR,Argentina,1
+23,"restaurant 7286|cerrillos road|carson city|ar","Restaurant 7286",B,"Cerrillos Road","Carson City",AR,Argentina,1
+24,"restaurant 20266|north broadway street|charleston|ar","Restaurant 20266",C,"North Broadway Street",Charleston,AR,Argentina,1
+25,"restaurant 24618|lindbergh blvd|charleston|ar","Restaurant 24618",D,"Lindbergh Blvd",Charleston,AR,Argentina,1
+26,"restaurant 26241|carpinteria north|charleston|ar","Restaurant 26241",A,"Carpinteria North",Charleston,AR,Argentina,1
+27,"restaurant 3917|san ysidro blvd|cheyenne|ar","Restaurant 3917",A,"San Ysidro Blvd",Cheyenne,AR,Argentina,1
+28,"restaurant 22913|south roosevelt drive|columbia|ar","Restaurant 22913",B,"South Roosevelt Drive",Columbia,AR,Argentina,1
+29,"restaurant 6732|cerrillos road|columbia|ar","Restaurant 6732",A,"Cerrillos Road",Columbia,AR,Argentina,1
+30,"restaurant 25564|lake tahoe blvd.|columbus|ar","Restaurant 25564",B,"Lake Tahoe Blvd.",Columbus,AR,Argentina,1
+31,"restaurant 9611|jones road|columbus|ar","Restaurant 9611",A,"Jones Road",Columbus,AR,Argentina,1
+32,"restaurant 12333|richmond hill|concord|ar","Restaurant 12333",C,"Richmond Hill",Concord,AR,Argentina,1
+33,"restaurant 13246|calle real|concord|ar","Restaurant 13246",C,"Calle Real",Concord,AR,Argentina,1
+34,"restaurant 14677|lawrenceville suwanee|denver|ar","Restaurant 14677",D,"Lawrenceville Suwanee",Denver,AR,Argentina,1
+35,"restaurant 17926|santa rosa north|denver|ar","Restaurant 17926",B,"Santa Rosa North",Denver,AR,Argentina,1
+36,"restaurant 27207|east main street|denver|ar","Restaurant 27207",B,"East Main Street",Denver,AR,Argentina,1
+37,"restaurant 18451|steele lane|des moines|ar","Restaurant 18451",D,"Steele Lane","Des Moines",AR,Argentina,1
+38,"restaurant 20328|tully road east|des moines|ar","Restaurant 20328",B,"Tully Road East","Des Moines",AR,Argentina,1
+39,"restaurant 26757|tully road east|frankfort|ar","Restaurant 26757",B,"Tully Road East",Frankfort,AR,Argentina,1
+40,"restaurant 19418|corona del mar|hartford|ar","Restaurant 19418",C,"Corona Del Mar",Hartford,AR,Argentina,1
+41,"restaurant 4712|harbor dr|helena|ar","Restaurant 4712",C,"Harbor Dr",Helena,AR,Argentina,1
+42,"restaurant 18306|carpinteria north|honolulu|ar","Restaurant 18306",A,"Carpinteria North",Honolulu,AR,Argentina,1
+43,"restaurant 28431|french camp turnpike road|honolulu|ar","Restaurant 28431",A,"French Camp Turnpike Road",Honolulu,AR,Argentina,1
+44,"restaurant 14150|grandview drive|indianapolis|ar","Restaurant 14150",A,"Grandview Drive",Indianapolis,AR,Argentina,1
+45,"restaurant 29388|n kentwood|jackson|ar","Restaurant 29388",A,"N Kentwood",Jackson,AR,Argentina,1
+46,"restaurant 16582|moreno drive|jefferson city|ar","Restaurant 16582",C,"Moreno Drive","Jefferson City",AR,Argentina,1
+47,"restaurant 19679|moreno drive|jefferson city|ar","Restaurant 19679",D,"Moreno Drive","Jefferson City",AR,Argentina,1
+48,"restaurant 22705|greenwood road|jefferson city|ar","Restaurant 22705",B,"Greenwood Road","Jefferson City",AR,Argentina,1
+49,"restaurant 25290|carpinteria south|lincoln|ar","Restaurant 25290",D,"Carpinteria South",Lincoln,AR,Argentina,1
+50,"restaurant 6310|westside freeway|lincoln|ar","Restaurant 6310",B,"Westside Freeway",Lincoln,AR,Argentina,1
+51,"restaurant 15024|san marcos|madison|ar","Restaurant 15024",C,"San Marcos",Madison,AR,Argentina,1
+52,"restaurant 22726|cerrillos road|madison|ar","Restaurant 22726",C,"Cerrillos Road",Madison,AR,Argentina,1
+53,"restaurant 4346|lindbergh blvd|madison|ar","Restaurant 4346",B,"Lindbergh Blvd",Madison,AR,Argentina,1
+54,"restaurant 17985|padre boulevard|montgomery|ar","Restaurant 17985",A,"Padre Boulevard",Montgomery,AR,Argentina,1
+55,"restaurant 10677|east main street|montpelier|ar","Restaurant 10677",A,"East Main Street",Montpelier,AR,Argentina,1
+56,"restaurant 18218|san marcos|montpelier|ar","Restaurant 18218",C,"San Marcos",Montpelier,AR,Argentina,1
+57,"restaurant 20316|bayshore freeway|montpelier|ar","Restaurant 20316",A,"Bayshore Freeway",Montpelier,AR,Argentina,1
+58,"restaurant 8597|santa monica road|montpelier|ar","Restaurant 8597",C,"Santa Monica Road",Montpelier,AR,Argentina,1
+59,"restaurant 10899|greenwood road|nashville|ar","Restaurant 10899",A,"Greenwood Road",Nashville,AR,Argentina,1
+60,"restaurant 12770|bowles avenue|nashville|ar","Restaurant 12770",B,"Bowles Avenue",Nashville,AR,Argentina,1
+61,"restaurant 1625|san luis obispo north|oklahoma city|ar","Restaurant 1625",B,"San Luis Obispo North","Oklahoma City",AR,Argentina,1
+62,"restaurant 26358|newbury road|oklahoma city|ar","Restaurant 26358",C,"Newbury Road","Oklahoma City",AR,Argentina,1
+63,"restaurant 29822|timberlane drive|oklahoma city|ar","Restaurant 29822",C,"Timberlane Drive","Oklahoma City",AR,Argentina,1
+64,"restaurant 5428|santa rosa north|oklahoma city|ar","Restaurant 5428",C,"Santa Rosa North","Oklahoma City",AR,Argentina,1
+65,"restaurant 5802|harry s truman blvd|oklahoma city|ar","Restaurant 5802",A,"Harry S Truman Blvd","Oklahoma City",AR,Argentina,1
+66,"restaurant 23193|tanger blvd|pierre|ar","Restaurant 23193",A,"Tanger Blvd",Pierre,AR,Argentina,1
+67,"restaurant 23388|santa rosa south|pierre|ar","Restaurant 23388",D,"Santa Rosa South",Pierre,AR,Argentina,1
+68,"restaurant 10501|cabrillo highway|providence|ar","Restaurant 10501",D,"Cabrillo Highway",Providence,AR,Argentina,1
+69,"restaurant 20099|padre boulevard|providence|ar","Restaurant 20099",D,"Padre Boulevard",Providence,AR,Argentina,1
+70,"restaurant 28529|bailard avenue|providence|ar","Restaurant 28529",C,"Bailard Avenue",Providence,AR,Argentina,1
+71,"restaurant 17905|cabrillo highway|raleigh|ar","Restaurant 17905",C,"Cabrillo Highway",Raleigh,AR,Argentina,1
+72,"restaurant 10563|south highway|richmond|ar","Restaurant 10563",C,"South Highway",Richmond,AR,Argentina,1
+73,"restaurant 29078|richmond hill|sacramento|ar","Restaurant 29078",B,"Richmond Hill",Sacramento,AR,Argentina,1
+74,"restaurant 4880|el camino real|sacramento|ar","Restaurant 4880",D,"El Camino Real",Sacramento,AR,Argentina,1
+75,"restaurant 13378|carpinteria south|saint paul|ar","Restaurant 13378",D,"Carpinteria South","Saint Paul",AR,Argentina,1
+76,"restaurant 2028|carpinteria south|saint paul|ar","Restaurant 2028",B,"Carpinteria South","Saint Paul",AR,Argentina,1
+77,"restaurant 4615|moreno drive|salem|ar","Restaurant 4615",D,"Moreno Drive",Salem,AR,Argentina,1
+78,"restaurant 154|lawrenceville suwanee|salt lake city|ar","Restaurant 154",B,"Lawrenceville Suwanee","Salt Lake City",AR,Argentina,1
+79,"restaurant 8996|carpinteria south|salt lake city|ar","Restaurant 8996",A,"Carpinteria South","Salt Lake City",AR,Argentina,1
+80,"restaurant 9804|jean de la fontaine|salt lake city|ar","Restaurant 9804",A,"Jean de la Fontaine","Salt Lake City",AR,Argentina,1
+81,"restaurant 19805|katella avenue|santa fe|ar","Restaurant 19805",B,"Katella Avenue","Santa Fe",AR,Argentina,1
+82,"restaurant 21642|pacific hwy s|santa fe|ar","Restaurant 21642",B,"Pacific Hwy S","Santa Fe",AR,Argentina,1
+83,"restaurant 1479|santa rosa south|tallahassee|ar","Restaurant 1479",C,"Santa Rosa South",Tallahassee,AR,Argentina,1
+84,"restaurant 22315|padre boulevard|topeka|ar","Restaurant 22315",C,"Padre Boulevard",Topeka,AR,Argentina,1
+85,"restaurant 26858|erringer road|trenton|ar","Restaurant 26858",A,"Erringer Road",Trenton,AR,Argentina,1
+86,"restaurant 9843|w. russell st.|annapolis|br","Restaurant 9843",B,"W. Russell St.",Annapolis,BR,Brasil,1
+87,"restaurant 26778|santa ana freeway|augusta|br","Restaurant 26778",C,"Santa Ana Freeway",Augusta,BR,Brasil,1
+88,"restaurant 15135|tully road east|austin|br","Restaurant 15135",C,"Tully Road East",Austin,BR,Brasil,1
+89,"restaurant 9105|westside freeway|baton rouge|br","Restaurant 9105",C,"Westside Freeway","Baton Rouge",BR,Brasil,1
+90,"restaurant 27116|w. russell st.|boise|br","Restaurant 27116",C,"W. Russell St.",Boise,BR,Brasil,1
+91,"restaurant 5687|north atherton street|boston|br","Restaurant 5687",D,"North Atherton Street",Boston,BR,Brasil,1
+92,"restaurant 9890|grandview drive|boston|br","Restaurant 9890",A,"Grandview Drive",Boston,BR,Brasil,1
+93,"restaurant 14414|harry s truman blvd|carson city|br","Restaurant 14414",A,"Harry S Truman Blvd","Carson City",BR,Brasil,1
+94,"restaurant 415|east 1st street|carson city|br","Restaurant 415",B,"East 1st Street","Carson City",BR,Brasil,1
+95,"restaurant 21887|milpas street|columbia|br","Restaurant 21887",C,"Milpas Street",Columbia,BR,Brasil,1
+96,"restaurant 2190|via real|columbus|br","Restaurant 2190",B,"Via Real",Columbus,BR,Brasil,1
+97,"restaurant 5540|padre boulevard|columbus|br","Restaurant 5540",B,"Padre Boulevard",Columbus,BR,Brasil,1
+98,"restaurant 8255|moreno drive|concord|br","Restaurant 8255",B,"Moreno Drive",Concord,BR,Brasil,1
+99,"restaurant 22956|north erringer road|denver|br","Restaurant 22956",B,"North Erringer Road",Denver,BR,Brasil,1
+100,"restaurant 28209|san simeon|denver|br","Restaurant 28209",A,"San Simeon",Denver,BR,Brasil,1
+101,"restaurant 3676|south roosevelt drive|denver|br","Restaurant 3676",A,"South Roosevelt Drive",Denver,BR,Brasil,1
+102,"restaurant 11254|fairview avenue|des moines|br","Restaurant 11254",C,"Fairview Avenue","Des Moines",BR,Brasil,1
+103,"restaurant 18602|french camp turnpike road|dover|br","Restaurant 18602",B,"French Camp Turnpike Road",Dover,BR,Brasil,1
+104,"restaurant 24930|hutchinson rd|dover|br","Restaurant 24930",B,"Hutchinson Rd",Dover,BR,Brasil,1
+105,"restaurant 5694|santa rosa north|dover|br","Restaurant 5694",B,"Santa Rosa North",Dover,BR,Brasil,1
+106,"restaurant 14264|east 1st street|frankfort|br","Restaurant 14264",D,"East 1st Street",Frankfort,BR,Brasil,1
+107,"restaurant 2269|n kentwood|frankfort|br","Restaurant 2269",C,"N Kentwood",Frankfort,BR,Brasil,1
+108,"restaurant 29542|corona del mar|honolulu|br","Restaurant 29542",C,"Corona Del Mar",Honolulu,BR,Brasil,1
+109,"restaurant 3124|santa rosa north|honolulu|br","Restaurant 3124",B,"Santa Rosa North",Honolulu,BR,Brasil,1
+110,"restaurant 23756|fairview avenue|indianapolis|br","Restaurant 23756",D,"Fairview Avenue",Indianapolis,BR,Brasil,1
+111,"restaurant 2077|santa monica road|jackson|br","Restaurant 2077",D,"Santa Monica Road",Jackson,BR,Brasil,1
+112,"restaurant 2636|n harrison st|jackson|br","Restaurant 2636",B,"N Harrison St",Jackson,BR,Brasil,1
+113,"restaurant 5663|santa rosa south|jackson|br","Restaurant 5663",B,"Santa Rosa South",Jackson,BR,Brasil,1
+114,"restaurant 22381|north preisker lane|jefferson city|br","Restaurant 22381",B,"North Preisker Lane","Jefferson City",BR,Brasil,1
+115,"restaurant 24959|east main street|juneau|br","Restaurant 24959",C,"East Main Street",Juneau,BR,Brasil,1
+116,"restaurant 23016|san marcos|lincoln|br","Restaurant 23016",D,"San Marcos",Lincoln,BR,Brasil,1
+117,"restaurant 7932|south roosevelt drive|madison|br","Restaurant 7932",B,"South Roosevelt Drive",Madison,BR,Brasil,1
+118,"restaurant 27242|san simeon|montgomery|br","Restaurant 27242",A,"San Simeon",Montgomery,BR,Brasil,1
+119,"restaurant 8662|north ventu park road|nashville|br","Restaurant 8662",D,"North Ventu Park Road",Nashville,BR,Brasil,1
+120,"restaurant 11593|santa monica road|olympia|br","Restaurant 11593",D,"Santa Monica Road",Olympia,BR,Brasil,1
+121,"restaurant 16182|carpinteria avenue|olympia|br","Restaurant 16182",C,"Carpinteria Avenue",Olympia,BR,Brasil,1
+122,"restaurant 10825|greenwood road|phoenix|br","Restaurant 10825",C,"Greenwood Road",Phoenix,BR,Brasil,1
+123,"restaurant 20290|camelback rd|phoenix|br","Restaurant 20290",C,"Camelback Rd",Phoenix,BR,Brasil,1
+124,"restaurant 16791|bailard avenue|providence|br","Restaurant 16791",C,"Bailard Avenue",Providence,BR,Brasil,1
+125,"restaurant 2754|lindbergh blvd|raleigh|br","Restaurant 2754",D,"Lindbergh Blvd",Raleigh,BR,Brasil,1
+126,"restaurant 16672|w. russell st.|saint paul|br","Restaurant 16672",D,"W. Russell St.","Saint Paul",BR,Brasil,1
+127,"restaurant 10669|cabrillo highway|salt lake city|br","Restaurant 10669",D,"Cabrillo Highway","Salt Lake City",BR,Brasil,1
+128,"restaurant 12114|lawrenceville suwanee|salt lake city|br","Restaurant 12114",B,"Lawrenceville Suwanee","Salt Lake City",BR,Brasil,1
+129,"restaurant 21828|n kentwood|salt lake city|br","Restaurant 21828",A,"N Kentwood","Salt Lake City",BR,Brasil,1
+130,"restaurant 20814|san luis obispo north|santa fe|br","Restaurant 20814",A,"San Luis Obispo North","Santa Fe",BR,Brasil,1
+131,"restaurant 21515|via real|santa fe|br","Restaurant 21515",D,"Via Real","Santa Fe",BR,Brasil,1
+132,"restaurant 27057|s rustle st|santa fe|br","Restaurant 27057",B,"S Rustle St","Santa Fe",BR,Brasil,1
+133,"restaurant 28140|french camp turnpike road|santa fe|br","Restaurant 28140",A,"French Camp Turnpike Road","Santa Fe",BR,Brasil,1
+134,"restaurant 14612|san luis obispo north|springfield|br","Restaurant 14612",B,"San Luis Obispo North",Springfield,BR,Brasil,1
+135,"restaurant 19121|monroe street|springfield|br","Restaurant 19121",A,"Monroe Street",Springfield,BR,Brasil,1
+136,"restaurant 28051|santa monica road|springfield|br","Restaurant 28051",B,"Santa Monica Road",Springfield,BR,Brasil,1
+137,"restaurant 284|north broadway street|springfield|br","Restaurant 284",A,"North Broadway Street",Springfield,BR,Brasil,1
+138,"restaurant 4984|corona del mar|springfield|br","Restaurant 4984",C,"Corona Del Mar",Springfield,BR,Brasil,1
+139,"restaurant 17287|newbury road|trenton|br","Restaurant 17287",D,"Newbury Road",Trenton,BR,Brasil,1
+140,"restaurant 18690|north preisker lane|albany|cl","Restaurant 18690",D,"North Preisker Lane",Albany,CL,Chile,1
+141,"restaurant 7479|bayshore freeway|augusta|cl","Restaurant 7479",C,"Bayshore Freeway",Augusta,CL,Chile,1
+142,"restaurant 20599|richmond hill|baton rouge|cl","Restaurant 20599",A,"Richmond Hill","Baton Rouge",CL,Chile,1
+143,"restaurant 781|san diego freeway|boise|cl","Restaurant 781",A,"San Diego Freeway",Boise,CL,Chile,1
+144,"restaurant 18951|newbury road|boston|cl","Restaurant 18951",D,"Newbury Road",Boston,CL,Chile,1
+145,"restaurant 9699|erringer road|carson city|cl","Restaurant 9699",B,"Erringer Road","Carson City",CL,Chile,1
+146,"restaurant 2675|santa rosa south|columbia|cl","Restaurant 2675",D,"Santa Rosa South",Columbia,CL,Chile,1
+147,"restaurant 5247|bowles avenue|hartford|cl","Restaurant 5247",B,"Bowles Avenue",Hartford,CL,Chile,1
+148,"restaurant 12796|burnett road|indianapolis|cl","Restaurant 12796",B,"Burnett Road",Indianapolis,CL,Chile,1
+149,"restaurant 5329|via real|lincoln|cl","Restaurant 5329",D,"Via Real",Lincoln,CL,Chile,1
+150,"restaurant 17800|san diego freeway|nashville|cl","Restaurant 17800",B,"San Diego Freeway",Nashville,CL,Chile,1
+151,"restaurant 23698|padre boulevard|nashville|cl","Restaurant 23698",D,"Padre Boulevard",Nashville,CL,Chile,1
+152,"restaurant 24704|hutchinson rd|nashville|cl","Restaurant 24704",D,"Hutchinson Rd",Nashville,CL,Chile,1
+153,"restaurant 12693|woodson rd.|oklahoma city|cl","Restaurant 12693",D,"Woodson Rd.","Oklahoma City",CL,Chile,1
+154,"restaurant 6282|santa monica road|oklahoma city|cl","Restaurant 6282",B,"Santa Monica Road","Oklahoma City",CL,Chile,1
+155,"restaurant 22334|monroe street|richmond|cl","Restaurant 22334",D,"Monroe Street",Richmond,CL,Chile,1
+156,"restaurant 2925|hutchinson rd|salt lake city|cl","Restaurant 2925",D,"Hutchinson Rd","Salt Lake City",CL,Chile,1
+157,"restaurant 6112|apalachee parkway|santa fe|cl","Restaurant 6112",C,"Apalachee Parkway","Santa Fe",CL,Chile,1
+158,"restaurant 8277|carpinteria avenue|santa fe|cl","Restaurant 8277",D,"Carpinteria Avenue","Santa Fe",CL,Chile,1
+159,"restaurant 10040|e fowler avenue|nashville|py","Restaurant 10040",B,"E Fowler Avenue",Nashville,PY,Paraguay,1
+160,"restaurant 3259|moreno drive|santa fe|py","Restaurant 3259",C,"Moreno Drive","Santa Fe",PY,Paraguay,1
+161,"restaurant 20930|east calle primera|albany|uy","Restaurant 20930",D,"East Calle Primera",Albany,UY,Uruguay,1
+162,"restaurant 25957|east 1st street|albany|uy","Restaurant 25957",A,"East 1st Street",Albany,UY,Uruguay,1
+163,"restaurant 15007|via real|annapolis|uy","Restaurant 15007",A,"Via Real",Annapolis,UY,Uruguay,1
+164,"restaurant 8901|south roosevelt drive|annapolis|uy","Restaurant 8901",D,"South Roosevelt Drive",Annapolis,UY,Uruguay,1
+165,"restaurant 12873|s rustle st|atlanta|uy","Restaurant 12873",A,"S Rustle St",Atlanta,UY,Uruguay,1
+166,"restaurant 5405|lindbergh blvd|atlanta|uy","Restaurant 5405",A,"Lindbergh Blvd",Atlanta,UY,Uruguay,1
+167,"restaurant 24939|san marcos|austin|uy","Restaurant 24939",B,"San Marcos",Austin,UY,Uruguay,1
+168,"restaurant 19493|camelback rd|baton rouge|uy","Restaurant 19493",C,"Camelback Rd","Baton Rouge",UY,Uruguay,1
+169,"restaurant 14056|cleveland ave.|bismarck|uy","Restaurant 14056",D,"Cleveland Ave.",Bismarck,UY,Uruguay,1
+170,"restaurant 15723|steele lane|bismarck|uy","Restaurant 15723",C,"Steele Lane",Bismarck,UY,Uruguay,1
+171,"restaurant 16288|north atherton street|bismarck|uy","Restaurant 16288",D,"North Atherton Street",Bismarck,UY,Uruguay,1
+172,"restaurant 21950|lindbergh blvd|bismarck|uy","Restaurant 21950",D,"Lindbergh Blvd",Bismarck,UY,Uruguay,1
+173,"restaurant 18288|camelback rd|boise|uy","Restaurant 18288",B,"Camelback Rd",Boise,UY,Uruguay,1
+174,"restaurant 24100|carpinteria north|boston|uy","Restaurant 24100",A,"Carpinteria North",Boston,UY,Uruguay,1
+175,"restaurant 25172|east fry blvd.|boston|uy","Restaurant 25172",D,"East Fry Blvd.",Boston,UY,Uruguay,1
+176,"restaurant 28901|harbor dr|boston|uy","Restaurant 28901",B,"Harbor Dr",Boston,UY,Uruguay,1
+177,"restaurant 9866|tanger blvd|boston|uy","Restaurant 9866",D,"Tanger Blvd",Boston,UY,Uruguay,1
+178,"restaurant 25762|san luis obispo north|carson city|uy","Restaurant 25762",D,"San Luis Obispo North","Carson City",UY,Uruguay,1
+179,"restaurant 29911|north broadway street|carson city|uy","Restaurant 29911",D,"North Broadway Street","Carson City",UY,Uruguay,1
+180,"restaurant 18187|apalachee parkway|charleston|uy","Restaurant 18187",D,"Apalachee Parkway",Charleston,UY,Uruguay,1
+181,"restaurant 7191|carpinteria south|columbia|uy","Restaurant 7191",A,"Carpinteria South",Columbia,UY,Uruguay,1
+182,"restaurant 26910|redwood highway|columbus|uy","Restaurant 26910",B,"Redwood Highway",Columbus,UY,Uruguay,1
+183,"restaurant 3767|padre boulevard|columbus|uy","Restaurant 3767",A,"Padre Boulevard",Columbus,UY,Uruguay,1
+184,"restaurant 19102|hutchinson rd|concord|uy","Restaurant 19102",D,"Hutchinson Rd",Concord,UY,Uruguay,1
+185,"restaurant 22392|milpas street|concord|uy","Restaurant 22392",B,"Milpas Street",Concord,UY,Uruguay,1
+186,"restaurant 19669|carpinteria north|frankfort|uy","Restaurant 19669",A,"Carpinteria North",Frankfort,UY,Uruguay,1
+187,"restaurant 6822|jones road|frankfort|uy","Restaurant 6822",A,"Jones Road",Frankfort,UY,Uruguay,1
+188,"restaurant 21726|carpinteria south|harrisburg|uy","Restaurant 21726",B,"Carpinteria South",Harrisburg,UY,Uruguay,1
+189,"restaurant 25470|south highway|harrisburg|uy","Restaurant 25470",D,"South Highway",Harrisburg,UY,Uruguay,1
+190,"restaurant 24329|tanger blvd|hartford|uy","Restaurant 24329",A,"Tanger Blvd",Hartford,UY,Uruguay,1
+191,"restaurant 3600|east main street|hartford|uy","Restaurant 3600",D,"East Main Street",Hartford,UY,Uruguay,1
+192,"restaurant 21373|lake tahoe blvd.|helena|uy","Restaurant 21373",D,"Lake Tahoe Blvd.",Helena,UY,Uruguay,1
+193,"restaurant 10998|n kentwood|honolulu|uy","Restaurant 10998",B,"N Kentwood",Honolulu,UY,Uruguay,1
+194,"restaurant 12949|richmond hill|honolulu|uy","Restaurant 12949",C,"Richmond Hill",Honolulu,UY,Uruguay,1
+195,"restaurant 6193|via real|honolulu|uy","Restaurant 6193",C,"Via Real",Honolulu,UY,Uruguay,1
+196,"restaurant 9684|via real|honolulu|uy","Restaurant 9684",B,"Via Real",Honolulu,UY,Uruguay,1
+197,"restaurant 17848|santa rosa south|indianapolis|uy","Restaurant 17848",B,"Santa Rosa South",Indianapolis,UY,Uruguay,1
+198,"restaurant 19422|santa rosa north|indianapolis|uy","Restaurant 19422",C,"Santa Rosa North",Indianapolis,UY,Uruguay,1
+199,"restaurant 23464|north ventu park road|indianapolis|uy","Restaurant 23464",D,"North Ventu Park Road",Indianapolis,UY,Uruguay,1
+200,"restaurant 5697|carpinteria south|indianapolis|uy","Restaurant 5697",A,"Carpinteria South",Indianapolis,UY,Uruguay,1
+201,"restaurant 28751|el camino real|jackson|uy","Restaurant 28751",C,"El Camino Real",Jackson,UY,Uruguay,1
+202,"restaurant 22300|south roosevelt drive|jefferson city|uy","Restaurant 22300",D,"South Roosevelt Drive","Jefferson City",UY,Uruguay,1
+203,"restaurant 15597|lawrenceville suwanee|juneau|uy","Restaurant 15597",C,"Lawrenceville Suwanee",Juneau,UY,Uruguay,1
+204,"restaurant 2071|san simeon|juneau|uy","Restaurant 2071",A,"San Simeon",Juneau,UY,Uruguay,1
+205,"restaurant 22814|moreno drive|juneau|uy","Restaurant 22814",C,"Moreno Drive",Juneau,UY,Uruguay,1
+206,"restaurant 25159|burnett road|juneau|uy","Restaurant 25159",D,"Burnett Road",Juneau,UY,Uruguay,1
+207,"restaurant 22727|lindbergh blvd|lansing|uy","Restaurant 22727",B,"Lindbergh Blvd",Lansing,UY,Uruguay,1
+208,"restaurant 25212|tully road east|lansing|uy","Restaurant 25212",D,"Tully Road East",Lansing,UY,Uruguay,1
+209,"restaurant 28691|newbury road|lansing|uy","Restaurant 28691",A,"Newbury Road",Lansing,UY,Uruguay,1
+210,"restaurant 17573|newbury road|little rock|uy","Restaurant 17573",B,"Newbury Road","Little Rock",UY,Uruguay,1
+211,"restaurant 39|harry s truman blvd|little rock|uy","Restaurant 39",D,"Harry S Truman Blvd","Little Rock",UY,Uruguay,1
+212,"restaurant 5181|apalachee parkway|montgomery|uy","Restaurant 5181",C,"Apalachee Parkway",Montgomery,UY,Uruguay,1
+213,"restaurant 10106|n kentwood|montpelier|uy","Restaurant 10106",A,"N Kentwood",Montpelier,UY,Uruguay,1
+214,"restaurant 1639|carpinteria avenue|montpelier|uy","Restaurant 1639",A,"Carpinteria Avenue",Montpelier,UY,Uruguay,1
+215,"restaurant 29125|katella avenue|montpelier|uy","Restaurant 29125",D,"Katella Avenue",Montpelier,UY,Uruguay,1
+216,"restaurant 29132|south highway|montpelier|uy","Restaurant 29132",B,"South Highway",Montpelier,UY,Uruguay,1
+217,"restaurant 29766|monroe street|montpelier|uy","Restaurant 29766",A,"Monroe Street",Montpelier,UY,Uruguay,1
+218,"restaurant 28899|s rustle st|nashville|uy","Restaurant 28899",C,"S Rustle St",Nashville,UY,Uruguay,1
+219,"restaurant 15599|san marcos|oklahoma city|uy","Restaurant 15599",D,"San Marcos","Oklahoma City",UY,Uruguay,1
+220,"restaurant 28655|north erringer road|oklahoma city|uy","Restaurant 28655",A,"North Erringer Road","Oklahoma City",UY,Uruguay,1
+221,"restaurant 20533|lindbergh blvd|olympia|uy","Restaurant 20533",C,"Lindbergh Blvd",Olympia,UY,Uruguay,1
+222,"restaurant 21292|bowles avenue|olympia|uy","Restaurant 21292",D,"Bowles Avenue",Olympia,UY,Uruguay,1
+223,"restaurant 22517|w. russell st.|olympia|uy","Restaurant 22517",A,"W. Russell St.",Olympia,UY,Uruguay,1
+224,"restaurant 17895|s rustle st|phoenix|uy","Restaurant 17895",A,"S Rustle St",Phoenix,UY,Uruguay,1
+225,"restaurant 6786|timberlane drive|phoenix|uy","Restaurant 6786",A,"Timberlane Drive",Phoenix,UY,Uruguay,1
+226,"restaurant 15732|carpinteria south|pierre|uy","Restaurant 15732",A,"Carpinteria South",Pierre,UY,Uruguay,1
+227,"restaurant 10629|east 1st street|providence|uy","Restaurant 10629",D,"East 1st Street",Providence,UY,Uruguay,1
+228,"restaurant 23321|east fry blvd.|providence|uy","Restaurant 23321",B,"East Fry Blvd.",Providence,UY,Uruguay,1
+229,"restaurant 9449|westside freeway|providence|uy","Restaurant 9449",C,"Westside Freeway",Providence,UY,Uruguay,1
+230,"restaurant 1571|n harrison st|raleigh|uy","Restaurant 1571",B,"N Harrison St",Raleigh,UY,Uruguay,1
+231,"restaurant 1615|san simeon|raleigh|uy","Restaurant 1615",C,"San Simeon",Raleigh,UY,Uruguay,1
+232,"restaurant 23142|san simeon|raleigh|uy","Restaurant 23142",B,"San Simeon",Raleigh,UY,Uruguay,1
+233,"restaurant 6554|el camino real|raleigh|uy","Restaurant 6554",A,"El Camino Real",Raleigh,UY,Uruguay,1
+234,"restaurant 27578|north preisker lane|sacramento|uy","Restaurant 27578",D,"North Preisker Lane",Sacramento,UY,Uruguay,1
+235,"restaurant 23537|san ysidro blvd|saint paul|uy","Restaurant 23537",A,"San Ysidro Blvd","Saint Paul",UY,Uruguay,1
+236,"restaurant 65|newbury road|saint paul|uy","Restaurant 65",A,"Newbury Road","Saint Paul",UY,Uruguay,1
+237,"restaurant 8207|carpinteria south|saint paul|uy","Restaurant 8207",D,"Carpinteria South","Saint Paul",UY,Uruguay,1
+238,"restaurant 1076|east fry blvd.|salem|uy","Restaurant 1076",B,"East Fry Blvd.",Salem,UY,Uruguay,1
+239,"restaurant 11975|lake tahoe blvd.|salem|uy","Restaurant 11975",C,"Lake Tahoe Blvd.",Salem,UY,Uruguay,1
+240,"restaurant 25113|milpas street|salem|uy","Restaurant 25113",D,"Milpas Street",Salem,UY,Uruguay,1
+241,"restaurant 3154|newbury road|salem|uy","Restaurant 3154",C,"Newbury Road",Salem,UY,Uruguay,1
+242,"restaurant 18587|santa rosa south|salt lake city|uy","Restaurant 18587",A,"Santa Rosa South","Salt Lake City",UY,Uruguay,1
+243,"restaurant 2720|moreno drive|salt lake city|uy","Restaurant 2720",B,"Moreno Drive","Salt Lake City",UY,Uruguay,1
+244,"restaurant 3918|south highway|salt lake city|uy","Restaurant 3918",C,"South Highway","Salt Lake City",UY,Uruguay,1
+245,"restaurant 15788|woodson rd.|santa fe|uy","Restaurant 15788",C,"Woodson Rd.","Santa Fe",UY,Uruguay,1
+246,"restaurant 22953|east main street|santa fe|uy","Restaurant 22953",C,"East Main Street","Santa Fe",UY,Uruguay,1
+247,"restaurant 16597|cerrillos road|springfield|uy","Restaurant 16597",B,"Cerrillos Road",Springfield,UY,Uruguay,1
+248,"restaurant 27978|castillo drive|springfield|uy","Restaurant 27978",A,"Castillo Drive",Springfield,UY,Uruguay,1
+249,"restaurant 6418|east 1st street|tallahassee|uy","Restaurant 6418",C,"East 1st Street",Tallahassee,UY,Uruguay,1
+250,"restaurant 8708|tanger blvd|topeka|uy","Restaurant 8708",C,"Tanger Blvd",Topeka,UY,Uruguay,1

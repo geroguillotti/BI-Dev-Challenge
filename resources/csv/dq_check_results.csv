@@ -1,0 +1,6 @@
+check_name,check_description,severity,status,observed_value,expected_value,checked_at
+fact_orders_vs_source_count,"Difference between distinct order_id in source and rows in fact_orders",ERROR,PASS,0.0,0.0,"2025-10-17 20:38:24"
+fact_orders_null_restaurant_key,"Number of rows in fact_orders with missing restaurant_key",WARNING,PASS,0.0,0.0,"2025-10-17 20:38:24"
+fact_orders_negative_amounts,"Number of fact_orders rows with negative local amount or tax",ERROR,PASS,0.0,0.0,"2025-10-17 20:38:24"
+fact_orders_missing_usd_conversion,"Count of orders with local amount > 0 but missing USD conversion",WARNING,PASS,0.0,0.0,"2025-10-17 20:38:24"
+fact_orders_delivery_time_outliers,"Count of orders with delivery time greater than 1 day (likely data issue)",WARNING,PASS,0.0,0.0,"2025-10-17 20:38:24"
